@@ -1,8 +1,10 @@
-# Autonomous AI Commerce Concierge & Cart Orchestrator
+# CartOrchestrator
 
-An enterprise-grade, zero-trust autonomous AI shopping engine powered by **Google Gemini Tool-Calling (`@google/genai`)**, **Node.js/Express**, **MongoDB (Mongoose)**, and **Razorpay Payment Gateway**.
+**A chat-based shopping cart with server-controlled checkout.** Gemini interprets shopper requests. Express and MongoDB enforce inventory, coupon rules, and order totals. Razorpay test mode lets you walk through checkout, and an audit trail records order events.
 
-Designed with **Nutlope Hallmark** minimalist principles and featuring a **Skiper-15 3D isometric preloader**, precision vector branding, real-time WebSocket communication, and an immutable cryptographic audit registry.
+[Try a checkout scenario](#-interactive-demos--guardrail-verifications) · [Run locally](#-setup--quickstart-guide) · [Explore the architecture](#-system-architecture--flow)
+
+Start with the expired-coupon scenario to see how the assistant explains the result while the backend enforces the price.
 
 ---
 
@@ -176,8 +178,8 @@ Test these realistic scenarios directly in the chat interface at [`http://localh
 
 ### 2. Installation
 ```bash
-git clone <repository_url>
-cd Razor
+git clone https://github.com/Rewaskc02-lang/CartOrchestrator.git
+cd CartOrchestrator
 npm install
 ```
 
