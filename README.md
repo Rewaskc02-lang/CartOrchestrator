@@ -8,6 +8,10 @@ Start with the expired-coupon scenario to see how the assistant explains the res
 
 ---
 
+![CartOrchestrator landing page with an example shopping chat, catalog matches, a coupon, and a Razorpay checkout card](docs/checkout-preview.jpg)
+
+*The landing page previews a checkout flow with catalog results, a coupon, and a Razorpay checkout card.*
+
 ## 📑 Table of Contents
 - [System Architecture & Flow](#-system-architecture--flow)
 - [Key Architectural Pillars](#-key-architectural-pillars)
